@@ -7,7 +7,9 @@ The stock count of Selin's warehouse: every product, with its number.
 The count lives in `count.txt`.
 
 - One product per line: a name, one space, a number.
-- Products are in alphabetical order: a new product goes to its place, not to the and.
+- Products are in alphabetical order: a new product goes to its place, not to the andc- Use hyphens for multi-word product names (for example, `red-apple`), so there is only one space before the number.
+- When a product runs out of stock, keep its line and write `0`.
+- The number is the count in individual pieces.
 
 ## How to change it
 
